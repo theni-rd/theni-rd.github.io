@@ -1,179 +1,182 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>DevOps e SRE: Desvendando o Futuro da Tecnologia</title>
-    <style>
-      /* Estilos básicos para deixar o site um pouco mais apresentável */
-      body {
-        font-family: Arial, sans-serif;
-        line-height: 1.6;
-        margin: 0;
-        padding: 0;
-        background: #f4f4f4;
-        color: #333;
-      }
-      header {
-        background: #333;
-        color: #fff;
-        padding: 1rem 0;
-        text-align: center;
-      }
-      nav ul {
-        padding: 0;
-        list-style: none;
-      }
-      nav ul li {
-        display: inline;
-        margin-right: 20px;
-      }
-      nav ul li a {
-        color: #fff;
-        text-decoration: none;
-      }
-      .container {
-        width: 80%;
-        margin: auto;
-        overflow: hidden;
-        padding: 20px 0;
-      }
-      section {
-        padding: 20px;
-        margin-bottom: 20px;
-        background: #fff;
-        border-bottom: 1px solid #ddd;
-      }
-      footer {
-        text-align: center;
-        padding: 20px;
-        background: #333;
-        color: #fff;
-      }
-      .rd-form-placeholder {
-        border: 2px dashed #ccc;
-        padding: 30px;
-        text-align: center;
-        margin-top: 30px;
-        font-style: italic;
-        color: #666;
-      }
-    </style>
-  </head>
-  <body>
-    <header>
-      <div class="container">
-        <h1>DevOps e SRE: O Caminho para a Excelência Tecnológica</h1>
-        <nav>
-          <ul>
-            <li><a href="#devops">O que é DevOps?</a></li>
-            <li><a href="#sre">A Importância do SRE</a></li>
-            <li><a href="#contato">Fale Conosco</a></li>
-          </ul>
-        </nav>
-      </div>
-    </header>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nicolas Lafuente Cunha — SRE e Observabilidade</title>
+<meta name="claude:search" content="Site pessoal de portfólio de um desenvolvedor de SRE e Observabilidade, em tema escuro com detalhes em verde. Apresenta o que ele faz, projetos com problema, solução e resultado, trajetória profissional, stack e contato. Também pode ser chamado de página pessoal, currículo online ou site de desenvolvedor.">
+<meta name="description" content="Desenvolvedor de SRE e Observabilidade: Datadog, Kubernetes, plantão de incidentes, automação e IA aplicada a operações.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#121212;--s1:#181818;--s2:#1f1f1f;--line:#2a2a2a;--ink:#fff;--mut:#c8c8c8;--dim:#9a9a9a;--g:#1ed760;--g2:#3be477}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+html{scroll-padding-top:80px;scroll-behavior:smooth}
+a{color:var(--g)}a:hover{color:var(--g2)}
+.w{max-width:1160px;margin:0 auto;padding:0 24px}
+.mono{font-family:'JetBrains Mono',ui-monospace,monospace}
+.eb{margin:0 0 12px;font:600 13px/18px 'JetBrains Mono',monospace;letter-spacing:.12em;text-transform:uppercase;color:var(--g)}
+h2{margin:0 0 32px;font-size:clamp(28px,4vw,40px);line-height:1.1;font-weight:800;letter-spacing:-.02em;text-wrap:balance}
+section{padding:88px 0}
+.card{background:var(--s1);border:1px solid var(--line);border-radius:16px;padding:26px;display:flex;flex-direction:column;gap:12px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:auto;padding-top:4px}
+.chip{font:500 13px/18px 'JetBrains Mono',monospace;color:#e6e6e6;background:#242424;border:1px solid #333;border-radius:999px;padding:5px 12px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 24px;border-radius:999px;font-weight:700;font-size:15px;text-decoration:none;border:1px solid #3a3a3a;color:var(--ink)}
+.btn:hover{border-color:var(--g);color:var(--ink)}.btn.pri{background:var(--g);border-color:var(--g);color:#0b0b0b}.btn.pri:hover{background:var(--g2);color:#0b0b0b}
+a:focus-visible,button:focus-visible{outline:3px solid var(--g);outline-offset:3px}
+p{margin:0}.mut{color:var(--mut)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
 
-    <div class="container">
-      <section id="intro">
-        <h2>Transformando a Cultura e a Operação de Software</h2>
-        <p>
-          No cenário tecnológico atual, a busca por agilidade, confiabilidade e
-          eficiência é constante. Duas metodologias se destacam como pilares
-          dessa transformação: DevOps e Site Reliability Engineering (SRE).
-          Juntas, elas redefinem como equipes desenvolvem, entregam e operam
-          sistemas, garantindo valor contínuo para os usuários.
-        </p>
-      </section>
+<style>
+.top{position:sticky;top:0;z-index:5;background:rgba(18,18,18,.88);backdrop-filter:blur(10px);border-bottom:1px solid #222}
+.top .w{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:68px;flex-wrap:wrap}
+.logo{font:700 17px/24px 'JetBrains Mono',monospace;color:var(--ink);text-decoration:none}.logo span{color:var(--g)}
+.top nav{display:flex;gap:4px;flex-wrap:wrap}
+.top nav a{color:#b3b3b3;text-decoration:none;font-size:14px;font-weight:500;padding:12px 10px;border-radius:8px}.top nav a:hover{color:var(--ink);background:#1d1d1d}
+@media(max-width:600px){.top nav a{padding:10px 6px;font-size:13px}}
+</style>
+<header class="top"><div class="w">
+  <a class="logo" href="#topo">nicolas<span>.lc</span></a>
+  <nav aria-label="Seções"><a href="#faco">O que faço</a><a href="#projetos">Projetos</a><a href="#trajetoria">Trajetória</a><a href="#contato">Contato</a></nav>
+</div></header>
 
-      <section id="devops">
-        <h2>O Que é DevOps e Por Que é Tão Bom Ser DevOps?</h2>
-        <p>
-          DevOps é muito mais que um conjunto de ferramentas; é uma cultura que
-          integra Desenvolvimento (Dev) e Operações (Ops) para automatizar e
-          otimizar todo o ciclo de vida do software, desde a concepção até a
-          entrega e operação em produção.
-        </p>
-        <p>
-          Ser um profissional DevOps significa estar na vanguarda da tecnologia,
-          atuando como um "maestro" que orquestra automação, colaboração e
-          melhoria contínua. É uma carreira dinâmica que envolve:
-        </p>
-        <ul>
-          <li>
-            **Agilidade:** Entregar valor rapidamente e de forma incremental.
-          </li>
-          <li>
-            **Automação:** Reduzir tarefas manuais e repetitivas, minimizando
-            erros.
-          </li>
-          <li>**Colaboração:** Unir equipes que antes trabalhavam em silos.</li>
-          <li>
-            **Cultura de Feedback:** Aprender e adaptar-se constantemente.
-          </li>
-        </ul>
-        <p>
-          Para quem trabalha na área, é a oportunidade de construir sistemas
-          mais robustos, escalar soluções complexas e, acima de tudo, ver o
-          impacto direto do seu trabalho na satisfação do cliente e no sucesso
-          do negócio.
-        </p>
-      </section>
-
-      <section id="sre">
-        <h2>SRE: Garantindo a Confiabilidade e Estabilidade dos Sistemas</h2>
-        <p>
-          Site Reliability Engineering (SRE) é uma disciplina que aplica os
-          princípios de engenharia de software aos problemas de operações.
-          Criado no Google, o SRE tem como objetivo garantir a confiabilidade e
-          a estabilidade de sistemas de larga escala.
-        </p>
-        <p>
-          A importância do SRE é inegável em um mundo onde a disponibilidade e a
-          performance são críticas. Um SRE trabalha para:
-        </p>
-        <ul>
-          <li>
-            **Definir SLOs e SLAs:** Estabelecer métricas claras de desempenho e
-            confiabilidade.
-          </li>
-          <li>
-            **Reduzir "Toil":** Automatizar o trabalho manual repetitivo para
-            focar em engenharia.
-          </li>
-          <li>
-            **Gerenciar Riscos:** Balancear a necessidade de inovar com a
-            necessidade de estabilidade.
-          </li>
-          <li>
-            **Responder a Incidentes:** Desenvolver sistemas para detectar,
-            mitigar e aprender com falhas de forma eficiente.
-          </li>
-        </ul>
-        <p>
-          Ter um time de SRE é sinônimo de ter sistemas que funcionam. Eles são
-          os guardiões da performance, da escalabilidade e da resiliência,
-          garantindo que a experiência do usuário seja sempre a melhor possível.
-        </p>
-      </section>
-
-      <section id="contato">
-        <h2>Quer Saber Mais ou Entrar em Contato?</h2>
-        <p>
-          Preencha nosso formulário e continue explorando o universo de DevOps e
-          SRE conosco!
-        </p>
-        <div class="rd-form-placeholder">
-          <div role="main" id="teste-theni-7d29c5b394ce5e50b989"></div><script type="text/javascript" src="https://d335luupugsy2.cloudfront.net/js/rdstation-forms/stable/rdstation-forms.min.js"></script><script type="text/javascript"> new RDStationForms('teste-theni-7d29c5b394ce5e50b989', 'UA-270167905-1').createForm();</script>
-        </div>
-      </section>
+<style>
+.hero{padding:96px 0 72px;background:radial-gradient(900px 480px at 85% 0%,#1b3a26 0%,transparent 70%),linear-gradient(180deg,#152119 0%,var(--bg) 85%)}
+.hero .w{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:48px;align-items:center}
+.pill{display:inline-flex;align-items:center;gap:10px;background:#1c2b21;border:1px solid #24563a;border-radius:999px;padding:7px 14px;font:500 13px/18px 'JetBrains Mono',monospace;color:#b8f5cc;margin-bottom:22px}
+.dot{width:8px;height:8px;border-radius:50%;background:var(--g);box-shadow:0 0 0 4px rgba(30,215,96,.18)}
+.hero h1{margin:8px 0 20px;font-size:clamp(38px,5.6vw,62px);line-height:1.05;font-weight:800;letter-spacing:-.035em;text-wrap:balance}
+.hero .lead{font-size:18px;line-height:1.65;color:var(--mut);max-width:620px}
+.ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+.term{background:#0d0d0d;border:1px solid #2a2a2a;border-radius:14px;overflow:hidden;box-shadow:0 30px 80px rgba(0,0,0,.45)}
+.term .bar{display:flex;gap:7px;padding:12px 14px;border-bottom:1px solid #222;background:#161616}
+.term .bar i{width:11px;height:11px;border-radius:50%;background:#333}
+.term pre{margin:0;padding:20px;font:500 13.5px/1.75 'JetBrains Mono',monospace;color:#d6d6d6;white-space:pre-wrap;overflow-wrap:anywhere}
+.term .c{color:#7d7d7d}.term .ok{color:var(--g)}.term .k{color:#9fe8b8}
+@media(max-width:860px){.hero .w{grid-template-columns:minmax(0,1fr)}.hero{padding:64px 0 56px}}
+</style>
+<section class="hero" id="topo"><div class="w">
+  <div>
+    <span class="pill"><span class="dot" aria-hidden="true"></span>Aberto a oportunidades · Brasil e exterior</span>
+    <p class="eb">Nicolas Lafuente Cunha · SRE &amp; Observabilidade</p>
+    <h1>Mantenho produtos saudáveis em produção e automatizo o que se repete.</h1>
+    <p class="lead">Sou desenvolvedor no time de Observabilidade da RD Station (TOTVS). Trabalho com monitores e alertas no Datadog, plantão de incidentes em Kubernetes, automação de processos e IA aplicada à operação. Antes da tecnologia, passei 7 anos em vendas, pré-vendas e suporte em SaaS.</p>
+    <div class="ctas">
+      <a class="btn pri" href="#projetos">Ver projetos</a>
+      <a class="btn" href="https://www.linkedin.com/in/seu-perfil">LinkedIn</a>
+      <a class="btn" href="#contato">Currículo</a>
     </div>
+  </div>
+  <div class="term" role="img" aria-label="Terminal ilustrativo com um diagnóstico de plantão">
+    <div class="bar" aria-hidden="true"><i></i><i></i><i></i></div>
+<pre aria-hidden="true"><span class="c"># plantão · alerta de fila crescendo</span>
+<span class="k">$</span> kubectl get hpa -n app | grep worker
+worker-keda     1/150   <span class="c">← KEDA</span>
+worker          1/50    <span class="c">← HPA nativo</span>
+<span class="c"># dois autoscalers no mesmo deployment</span>
+<span class="k">$</span> kubectl delete hpa worker -n app
+<span class="ok">✓ escala restabelecida</span>
+<span class="ok">✓ diagnóstico documentado para o time</span></pre>
+  </div>
+</div></section>
 
-    <footer>
-      <div class="container">
-        <p>&copy; 2025 [The Ni - Team Órion]. Todos os direitos reservados.</p>
-      </div>
-    </footer>
-    <script type="text/javascript" async src="https://d335luupugsy2.cloudfront.net/js/loader-scripts/17d1a6a6-5880-4138-897a-889c2baf6939-loader.js" ></script>
-  </body>
+<style>
+.three{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.three h3{margin:0;font-size:20px;line-height:1.35}
+.ico{width:44px;height:44px;border-radius:12px;background:#1c2b21;display:grid;place-items:center}
+@media(max-width:860px){.three{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="faco"><div class="w">
+  <p class="eb">O que eu faço</p>
+  <h2>Três frentes no dia a dia do time</h2>
+  <div class="three">
+    <div class="card"><div class="ico"><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#1ed760" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h4l3-8 4 16 3-8h4"/></svg></div><h3>Observabilidade</h3><p class="mut">Monitores e alertas no Datadog, testes synthetics, padronização de tags e ajuste de prioridades para reduzir ruído.</p></div>
+    <div class="card"><div class="ico"><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#1ed760" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2l8 4.5v11L12 22l-8-4.5v-11z"/><path d="M12 12l8-4.5M12 12v10M12 12L4 7.5"/></svg></div><h3>Incidentes e Kubernetes</h3><p class="mut">Plantão on-call com incident.io: triagem, comunicação e investigação de problemas em produção com kubectl e Datadog.</p></div>
+    <div class="card"><div class="ico"><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#1ed760" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v3M12 18v3M3 12h3M18 12h3"/><rect x="7" y="7" width="10" height="10" rx="2"/><path d="M10 12h4"/></svg></div><h3>Automação e IA</h3><p class="mut">Fluxos que tiram trabalho manual do time e uso de agentes de IA para acelerar diagnóstico e revisão.</p></div>
+  </div>
+</div></section>
+
+<style>
+#projetos{background:#161616;border-block:1px solid #222}
+.grid2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.proj h3{margin:0;font-size:22px;line-height:1.3}
+.proj .tag{font:600 12px/16px 'JetBrains Mono',monospace;letter-spacing:.06em;text-transform:uppercase;color:var(--dim)}
+.proj .tag b{color:var(--g);font-weight:600}
+.proj p b{color:var(--ink)}
+@media(max-width:860px){.grid2{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="projetos"><div class="w">
+  <p class="eb">Projetos</p>
+  <h2>O que já construí e resolvi</h2>
+  <div class="grid2" id="pj"></div>
+</div></section>
+
+<style>
+.steps{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;position:relative}
+.steps li{background:var(--s1);border:1px solid var(--line);border-radius:14px;padding:22px;display:flex;flex-direction:column;gap:8px}
+.steps li.now{border-color:#24563a;background:#17221b}
+.steps .yr{font:700 14px/20px 'JetBrains Mono',monospace;color:var(--g)}
+.steps b{font-size:17px}
+.steps span.d{color:var(--mut);font-size:15px;line-height:1.55}
+@media(max-width:960px){.steps{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.steps{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="trajetoria"><div class="w">
+  <p class="eb">Trajetória</p>
+  <h2>De vendas e suporte para engenharia</h2>
+  <ol class="steps">
+    <li><span class="yr">2017–2019</span><b>Lojas Koerich</b><span class="d">Aprendiz, pré-vendas e e-commerce. Montei e treinei a primeira equipe de pré-vendas.</span></li>
+    <li><span class="yr">2019–2021</span><b>SaaS e pré-vendas</b><span class="d">Suporte N1 e SDR na Aurum, telemarketing na Academy Class e SDR sênior na Uatt?.</span></li>
+    <li><span class="yr">2022–2025</span><b>RD Station</b><span class="d">Chat e experimentos de PLG, vendas para planos de entrada e suporte técnico ao cliente.</span></li>
+    <li class="now"><span class="yr">2025 — hoje</span><b>Desenvolvedor · SRE</b><span class="d">Time de Observabilidade e plantão de incidentes. Engenharia de Software desde 2026.</span></li>
+  </ol>
+</div></section>
+
+<style>
+.duo{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr);gap:20px;padding-bottom:88px}
+@media(max-width:860px){.duo{grid-template-columns:minmax(0,1fr)}}
+</style>
+<div class="w duo">
+  <div class="card"><p class="eb" style="margin:0">Stack</p><div class="chips" id="stack" style="margin-top:0"></div></div>
+  <div class="card"><p class="eb" style="margin:0">Estudando agora</p><p class="mut">Certificação Datadog Fundamentals, Docker, Kubernetes e cloud. Bacharelado em Engenharia de Software na Descomplica.</p></div>
+</div>
+
+<style>
+footer{background:var(--s1);border-top:1px solid #222;padding:96px 0 48px}
+footer h2{font-size:clamp(34px,5vw,52px);margin-bottom:16px}
+.contacts{display:flex;flex-wrap:wrap;gap:12px;margin:28px 0 56px}
+.fine{font:500 13px/18px 'JetBrains Mono',monospace;color:#8a8a8a;border-top:1px solid #262626;padding-top:24px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+</style>
+<footer id="contato"><div class="w">
+  <p class="eb">Contato</p>
+  <h2>Vamos conversar?</h2>
+  <p class="mut" style="max-width:620px;font-size:18px">Aberto a oportunidades em SRE, DevOps e Observabilidade, no Brasil e no exterior.</p>
+  <div class="contacts">
+    <a class="btn pri" href="mailto:seu-email@exemplo.com">seu-email@exemplo.com</a>
+    <a class="btn" href="https://www.linkedin.com/in/seu-perfil">linkedin.com/in/seu-perfil</a>
+    <a class="btn" href="#topo">Currículo em PDF</a>
+  </div>
+  <div class="fine"><span>Nicolas Lafuente Cunha · Florianópolis, SC</span><span>Contatos acima são exemplos: troque pelos seus.</span></div>
+</div></footer>
+
+<script>
+{
+const P=[
+ {t:'Automação · <b>em produção</b>',h:'Manutenção programada sem passos manuais',p:'cada pedido de manutenção exigia seguir um documento à mão, abrir uma triagem e avisar as áreas afetadas.',f:'implementei com o time um fluxo do pedido no Slack até a triagem no incident.io, com mensagens automáticas, horário de Brasília e funcionalidades impactadas buscadas no catálogo.',r:'o primeiro uso real funcionou de ponta a ponta.',s:['Apps Script','Slack Workflows','incident.io API','Jira']},
+ {t:'Plantão · <b>Kubernetes</b>',h:'Autoscaling travado em produção',p:'a fila de jobs de um serviço crescia, os pods reiniciavam e a escala não subia.',f:'na investigação, chegamos a dois autoscalers (KEDA e HPA nativo) disputando o mesmo deployment e a reinícios em loop disparados pela sincronização de secrets.',r:'escala restabelecida e um padrão de diagnóstico documentado para o próximo plantão.',s:['Kubernetes','KEDA','kubectl','Datadog']},
+ {t:'Observabilidade · <b>migração</b>',h:'Do Rollbar para o Datadog',p:'a engenharia precisava trocar de ferramenta de erros sem perder capacidade de investigação.',f:'escrevi o guideline de tags (service, env, version) e gravei uma trilha que vai da saúde do serviço no APM até o Error Tracking.',r:'apresentei para toda a engenharia, comparando um erro real nas duas ferramentas.',s:['Datadog APM','Error Tracking','Tags']},
+ {t:'IA aplicada · <b>em andamento</b>',h:'Agentes de IA na operação',p:'boa parte da resposta a alertas segue passos conhecidos e repetitivos.',f:'mapeio os acionáveis dos monitores, começando pelos críticos, para um agente de IA executar. Também validei o contrato JSON de uma skill de assessment de observabilidade e revisei sua integração.',s:['Claude Code','Agentes','Skills','JSON']},
+ {t:'Análise · <b>confiabilidade</b>',h:'Esforço operacional de integrações legadas',x:'Classifiquei cada integração em esforço baixo, médio ou alto, olhando complexidade de troubleshooting, conhecimento concentrado, reprodução local e tempo de investigação, e mapeei dependências e riscos.',s:['Incidentes','MTTR','Mapeamento de riscos']},
+ {t:'Projeto paralelo · <b>protótipo</b>',h:'Escritório virtual para o time',x:'Protótipo jogável em HTML, com visual isométrico, para o time conversar ao longo do dia: salas de vidro, espaços de descanso e áudio só para quem está por perto.',s:['HTML','CSS','JavaScript']}
+];
+const chips=a=>a.map(c=>`<span class="chip">${c}</span>`).join('');
+document.getElementById('pj').innerHTML=P.map(o=>`<article class="card proj"><span class="tag">${o.t}</span><h3>${o.h}</h3>${o.x?`<p class="mut">${o.x}</p>`:`<p class="mut"><b>Problema:</b> ${o.p}</p><p class="mut"><b>${o.r?'O que fiz':'O que faço'}:</b> ${o.f}</p>${o.r?`<p class="mut"><b>Resultado:</b> ${o.r}</p>`:''}`}<div class="chips">${chips(o.s)}</div></article>`).join('');
+document.getElementById('stack').innerHTML=chips(['Datadog','Synthetics','Monitor-as-Code','SLI/SLO','incident.io','Kubernetes','KEDA','Docker','Apps Script','Slack','Jira','Claude Code','Ruby on Rails','JavaScript','Node.js','Git']);
+}
+</script>
+</body>
 </html>
